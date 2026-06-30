@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-label="Post 6 placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#211f1b"/>
+      <stop offset="1" stop-color="#13110d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#g)"/>
+  <line x1="194" y1="0" x2="194" y2="1080" stroke="#3a352d" stroke-width="1" opacity="0.5"/>
+  <line x1="540" y1="0" x2="540" y2="1080" stroke="#3a352d" stroke-width="1" opacity="0.5"/>
+  <line x1="886" y1="0" x2="886" y2="1080" stroke="#3a352d" stroke-width="1" opacity="0.5"/>
+  <line x1="0" y1="173" x2="1080" y2="173" stroke="#3a352d" stroke-width="1" opacity="0.4"/>
+  <line x1="0" y1="907" x2="1080" y2="907" stroke="#3a352d" stroke-width="1" opacity="0.4"/>
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="540" y="486" fill="#b8b0a2" font-family="Arial, sans-serif" font-size="19" letter-spacing="6">@BASHBYOPEOLUWA</text>
+    <text x="540" y="561.6" fill="#f6f2ec" font-size="54" font-style="italic">Post 6</text>
+    <text x="540" y="631.8" fill="#b8b0a2" font-family="Arial, sans-serif" font-size="17" letter-spacing="2">REPLACE — SOCIAL IMAGE</text>
+  </g>
+</svg>

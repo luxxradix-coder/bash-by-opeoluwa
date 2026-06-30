@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Architectural luxury, made in Lagos placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#211f1b"/>
+      <stop offset="1" stop-color="#13110d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <line x1="216" y1="0" x2="216" y2="630" stroke="#3a352d" stroke-width="1" opacity="0.5"/>
+  <line x1="600" y1="0" x2="600" y2="630" stroke="#3a352d" stroke-width="1" opacity="0.5"/>
+  <line x1="984" y1="0" x2="984" y2="630" stroke="#3a352d" stroke-width="1" opacity="0.5"/>
+  <line x1="0" y1="101" x2="1200" y2="101" stroke="#3a352d" stroke-width="1" opacity="0.4"/>
+  <line x1="0" y1="529" x2="1200" y2="529" stroke="#3a352d" stroke-width="1" opacity="0.4"/>
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="600" y="283.5" fill="#b8b0a2" font-family="Arial, sans-serif" font-size="22" letter-spacing="7">BASH BY OPEOLUWA</text>
+    <text x="600" y="327.6" fill="#f6f2ec" font-size="60" font-style="italic">Architectural luxury, made in Lagos</text>
+    <text x="600" y="368.54999999999995" fill="#b8b0a2" font-family="Arial, sans-serif" font-size="19" letter-spacing="2">REPLACE — 1200×630 OG IMAGE</text>
+  </g>
+</svg>

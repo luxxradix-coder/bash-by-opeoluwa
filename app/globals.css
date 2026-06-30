@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+/*
+  ────────────────────────────────────────────────────────────
+  BASH BY OPEOLUWA — Design tokens
+  Tailwind v4 centralises configuration in CSS via @theme.
+  These tokens are the single source of truth for colour,
+  typography, spacing and motion. Reference them in components
+  as utilities (e.g. bg-bone, text-ink, font-display).
+  ────────────────────────────────────────────────────────────
+*/
+
+@theme {
+  /* Palette — architectural warm-neutral with one West African earth accent */
+  --color-bone: #f6f2ec; /* background — warm off-white */
+  --color-ink: #1a1815; /* primary text — near-black charcoal */
+  --color-stone: #8c857a; /* secondary — muted warm grey */
+  --color-clay: #b25b3e; /* accent — restrained terracotta/ochre (use sparingly) */
+  --color-clay-deep: #8f4631; /* accent hover */
+  --color-line: #e3ddd3; /* hairline borders */
+
+  /* Typography — self-hosted via next/font (variables set in layout.tsx) */
+  --font-display: var(--font-fraunces); /* high-contrast editorial serif */
+  --font-sans: var(--font-manrope); /* clean grotesque body/UI */
+
+  /* Modular type scale (1.25 major-third), tuned for editorial display */
+  --text-eyebrow: 0.72rem;
+  --text-eyebrow--line-height: 1.1;
+  --text-eyebrow--letter-spacing: 0.22em;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.75rem;
+  --text-4xl: 3.75rem;
+  --text-5xl: 5rem;
+  --text-6xl: 6.75rem;
+
+  /* Spacing rhythm for editorial section padding */
+  --spacing-section: 7rem;
+  --spacing-section-lg: 11rem;
+
+  /* Easing — slow, confident, gallery-grade */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Base element resets layered on Tailwind preflight */
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--color-bone);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "kern", "liga", "calt";
+  }
+
+  /* Editorial serif defaults: optical sizing + tighter leading on display */
+  .font-display {
+    font-optical-sizing: auto;
+    letter-spacing: -0.01em;
+  }
+
+  /* Visible, on-brand focus ring for keyboard users (WCAG 2.1 AA) */
+  :focus-visible {
+    outline: 2px solid var(--color-clay);
+    outline-offset: 3px;
+    border-radius: 1px;
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: var(--color-ink);
+    color: var(--color-bone);
+  }
+}
+
+/* Reusable utilities */
+@layer utilities {
+  .text-eyebrow {
+    font-family: var(--font-sans);
+    font-size: var(--text-eyebrow);
+    line-height: var(--text-eyebrow--line-height);
+    letter-spacing: var(--text-eyebrow--letter-spacing);
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* Hairline rule used throughout the editorial grid */
+  .rule {
+    border-color: var(--color-line);
+  }
+
+  /* Subtle film-grain / paper texture for atmosphere on flat sections */
+  .paper-grain {
+    position: relative;
+  }
+  .paper-grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.025;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* Respect reduced-motion preference globally as a safety net.
+   Component-level Framer Motion also reads useReducedMotion(). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
